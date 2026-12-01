@@ -1,0 +1,7 @@
+.git
+.github
+.venv
+warehouse
+**/__pycache__
+**/*.pyc
+*.sqlite3*

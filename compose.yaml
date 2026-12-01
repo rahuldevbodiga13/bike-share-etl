@@ -1,0 +1,8 @@
+services:
+  etl:
+    build: .
+    volumes:
+      - warehouse:/data
+
+volumes:
+  warehouse:

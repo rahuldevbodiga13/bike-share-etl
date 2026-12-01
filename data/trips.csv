@@ -1,0 +1,9 @@
+trip_id,started_at,start_station,duration_minutes
+T001,2025-06-01T09:05:00-07:00,Waterfront,18
+T002,2025-06-01T10:30:00-07:00,Waterfront,7
+T003,2025-06-01T11:22:00-07:00,Science World,22
+T004,2025-06-01T14:00:00-07:00,Science World,3
+T005,2025-06-01T19:10:00-07:00,Waterfront,14
+T006,2025-06-02T08:45:00-07:00,Waterfront,11
+T007,2025-06-02T12:20:00-07:00,Science World,26
+T008,2025-06-02T13:55:00-07:00,Science World,9
