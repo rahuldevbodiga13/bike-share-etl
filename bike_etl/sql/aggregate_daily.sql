@@ -5,9 +5,9 @@ INSERT INTO daily_station_metrics (
     total_duration_minutes
 )
 SELECT
-    substr(started_at_utc, 1, 10) AS trip_date,
+    substr(started_at_utc, 1, 11) AS trip_date,
     start_station,
-    count(*) AS trip_count,
+    DISTINCT count(*) AS trip_count,
     sum(duration_minutes) AS total_duration_minutes
 FROM trips
 WHERE duration_minutes >= :min_trip_minutes
