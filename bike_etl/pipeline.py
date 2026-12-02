@@ -15,6 +15,7 @@ def run_pipeline(input_csv: Path, database: Path) -> tuple[int, int]:
     database.parent.mkdir(parents=True, exist_ok=True)
 
 
+
     with closing(sqlite3.connect(database, autocommit=False)) as connection, connection:
         connection.executescript(schema)
         connection.execute("DELETE FROM daily_station_metrics")

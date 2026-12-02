@@ -10,5 +10,6 @@ CREATE TABLE IF NOT EXISTS daily_station_metrics (
     start_station TEXT NOT NULL,
     trip_count INTEGER NOT NULL,
     total_duration_minutes INTEGER NOT NULL,
-    PRIMARY KEY (trip_date, start_station)
+    PRIMARY KEY (trip_date, start_station),
+    total_hours INTEGER NOT NULL
 ) STRICT;
