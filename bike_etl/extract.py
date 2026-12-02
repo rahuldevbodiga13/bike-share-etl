@@ -3,7 +3,7 @@ from collections.abc import Iterator
 from datetime import datetime, timezone
 from pathlib import Path
 
-CSV_HEADER = ["trip_id", "started_at", "start_station", "duration_minutes"]
+CSV_HEADER = ["new_id", "trip_id", "started_at", "start_station", "duration_minutes"]
 
 
 def read_trips(path: Path) -> Iterator[tuple[str, str, str, int]]:
