@@ -1,3 +1,4 @@
+# Merge demo: use the station totals example.
 import csv
 from collections.abc import Iterator
 from datetime import datetime, timezone

@@ -1,3 +1,4 @@
+-- Merge demo: use the station totals example.
 CREATE TABLE IF NOT EXISTS trips (
     trip_id TEXT NOT NULL PRIMARY KEY,
     started_at_utc TEXT NOT NULL,

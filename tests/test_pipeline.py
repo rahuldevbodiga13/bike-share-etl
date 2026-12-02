@@ -1,3 +1,4 @@
+# Merge demo: use the station totals example.
 import sqlite3
 import tempfile
 import unittest

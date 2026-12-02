@@ -1,8 +1,11 @@
+# Merge demo: use the station totals example.
 services:
   etl:
     build: .
     volumes:
       - warehouse:/data
 
+
+      
 volumes:
   warehouse:

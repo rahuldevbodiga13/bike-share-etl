@@ -1,3 +1,4 @@
+-- Merge demo: use the station totals example.
 INSERT INTO daily_station_metrics (
     trip_date,
     start_station,
