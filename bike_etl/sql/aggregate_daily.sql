@@ -12,3 +12,4 @@ SELECT
 FROM trips
 WHERE duration_minutes >= :min_trip_minutes
 GROUP BY trip_date, start_station;
+
