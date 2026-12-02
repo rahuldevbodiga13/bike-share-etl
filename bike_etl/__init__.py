@@ -1,1 +1,1 @@
-"""Load and summarize bike-share trips in SQLite."""
+"""Load and summarize the bike-share trips in SQLite."""
