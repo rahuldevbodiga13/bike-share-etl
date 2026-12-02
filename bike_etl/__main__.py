@@ -1,3 +1,4 @@
+# Merge demo: use the station totals example.
 import argparse
 import csv
 import sqlite3

@@ -1,3 +1,4 @@
+<!-- Merge demo: use the station totals example. -->
 # Bike Share ETL
 
 This batch pipeline loads a fictional bike-share CSV into SQLite and summarizes trips by UTC date and starting station. It runs with Python 3.12 or Docker Compose. The included data is ready to use offline with Python.
