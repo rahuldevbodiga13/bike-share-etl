@@ -4,11 +4,11 @@ from collections.abc import Iterator
 from datetime import datetime, timezone
 from pathlib import Path
 
-CSV_HEADER = ["new_id", "trip_id", "started_at", "start_station", "duration_minutes"]
+CSV_HEADER = ["t_id", "started_at", "start_station", "duration_minutes"]
 
 
 def read_trips(path: Path) -> Iterator[tuple[str, str, str, int]]:
-    """Yield validated CSV records with start times normalized to UTC."""
+    """Yield validated the CSV records with start times normalized to UTC."""
     with path.open(encoding="utf-8-sig", newline="") as source:
         rows = csv.reader(source, strict=True)
         if next(rows, None) != CSV_HEADER:
@@ -20,10 +20,10 @@ def read_trips(path: Path) -> Iterator[tuple[str, str, str, int]]:
             if len(row) != len(CSV_HEADER):
                 raise ValueError(f"{path}:{rows.line_num}: expected four fields")
 
-            trip_id, started_at, station, duration = (field.strip() for field in row)
+            t_id, started_at, station, duration = (field.strip() for field in row)
             try:
-                if not trip_id or not station:
-                    raise ValueError("trip_id and start_station are required")
+                if not t_id or not station:
+                    raise ValueError("t_id and start_station are required")
 
                 timestamp = datetime.fromisoformat(started_at)
                 if timestamp.utcoffset() is None:
@@ -37,4 +37,4 @@ def read_trips(path: Path) -> Iterator[tuple[str, str, str, int]]:
             except (ValueError, OverflowError) as error:
                 raise ValueError(f"{path}:{rows.line_num}: {error}") from error
 
-            yield trip_id, utc_timestamp, station, minutes
+            yield t_id, utc_timestamp, station, minutes

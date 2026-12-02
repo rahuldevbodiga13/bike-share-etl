@@ -8,7 +8,7 @@ from .pipeline import run_pipeline
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description="Load a bike-share CSV into SQLite.")
+    parser = argparse.ArgumentParser(description="Load a bike-share CSV files into SQLite.")
     parser.add_argument("--input", type=Path, default=Path("data/trips.csv"))
     parser.add_argument(
         "--database", type=Path, default=Path("warehouse/bike_share.sqlite3")

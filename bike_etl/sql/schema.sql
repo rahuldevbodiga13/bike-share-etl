@@ -1,6 +1,6 @@
 -- Merge demo: use the station totals example.
 CREATE TABLE IF NOT EXISTS trips (
-    trip_id TEXT NOT NULL PRIMARY KEY,
+    t_id TEXT NOT NULL PRIMARY KEY,
     started_at_utc TEXT NOT NULL,
     start_station TEXT NOT NULL,
     duration_minutes INTEGER NOT NULL CHECK (duration_minutes > 0)
