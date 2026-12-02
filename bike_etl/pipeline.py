@@ -26,7 +26,7 @@ def run_pipeline(input_csv: Path, database: Path) -> tuple[int, int]:
         connection.execute("DELETE FROM trips")
 
 
-         """
+        """
         Hello random
         """
 
